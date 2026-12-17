@@ -1,0 +1,6 @@
+{
+  "name": "Sapphire IQ — Amazon India BI Dashboard",
+  "description": "Enterprise business intelligence dashboard for Amazon India sales, profit, order status, fulfilment, and state performance analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
