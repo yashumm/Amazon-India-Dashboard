@@ -1,0 +1,80 @@
+SAPPHIRE IQ - AMAZON INDIA EXECUTIVE BUSINESS INTELLIGENCE REPORT
+Generated On,"24/12/2026, 9:23:02 pm"
+Source Dataset,Amazon Sales Data India.csv
+Active Date Filter,2024-01-01 to 2026-08-30
+Filtered Records,10000 of 10000 total rows
+
+1. EXECUTIVE KPI SUMMARY
+Metric,Value,Definition / Accounting Note
+Completed Sales (Delivered),"₹12,58,94,209.85",Sum of Total_Sales_INR for Delivered orders only
+In-Transit Pipeline Sales (Shipped),"₹1,42,46,941.40",Sum of Total_Sales_INR for Shipped orders
+Active Non-Cancelled Sales,"₹14,01,41,151.25",Delivered + Shipped sales (excludes Cancelled & Returned)
+Gross Recorded Order Value,"₹15,57,89,893.89",All orders including Returned & Cancelled
+Lost / Unrealized Order Value,"₹1,56,48,742.64",Returned + Cancelled order value
+Total Realized Profit,"₹3,31,67,008.49",Sum of Profit_INR for Delivered + Shipped orders
+Delivered Profit,"₹2,96,97,472.88",Sum of Profit_INR for Delivered orders only
+Total Orders (Unique Order_ID),"10,000",Unique Order_ID count across filtered scope
+Delivered Orders,"8,147",81.47% completion rate
+Shipped Orders,868,Currently in transit
+Returned Orders,485,4.85% return rate
+Cancelled Orders,500,5.00% cancellation rate
+Units Sold (Completed + Active),"22,436","20,257 delivered units"
+Average Order Value (Delivered),"₹15,452.83",Completed Sales / Delivered Orders
+Profit Margin % (Delivered),23.59%,Delivered Profit / Delivered Sales
+
+2. CATEGORY PERFORMANCE
+Category,Delivered Sales (INR),Delivered Profit (INR),Delivered Margin %,Realized Profit Del+Ship (INR),Active Units,Orders,Return Rate %,Cancellation Rate %
+Electronics & Mobiles,99520790.80,23478765.32,23.59,26310257.24,6813,3045,5.39,4.47
+Home & Kitchen,14776681.04,3493560.65,23.64,3837268.36,4224,1888,4.77,4.82
+Apparel & Fashion,8017822.27,1888211.22,23.55,2085354.00,5811,2580,4.26,5.74
+Beauty & Personal Care,2337659.68,544345.77,23.29,604390.41,3332,1499,5.00,5.60
+Pantry & Groceries,1241256.06,292589.92,23.57,329738.48,2256,988,4.66,4.15
+
+3. TOP 10 PRODUCTS BY DELIVERED SALES
+Product,Category,Delivered Sales (INR),Delivered Profit (INR),Units,Delivered Margin %
+Laptop Backpack,Electronics & Mobiles,21714323.43,5051748.75,1481,23.26
+Power Bank 20000mAh,Electronics & Mobiles,20683766.52,4970098.36,1397,24.03
+Wireless Earbuds,Electronics & Mobiles,19362738.45,4655578.88,1334,24.04
+5G Smartphone,Electronics & Mobiles,19152979.27,4424222.64,1334,23.10
+Smartwatch,Electronics & Mobiles,18606983.13,4377116.69,1267,23.52
+Cotton Bedsheet Double,Home & Kitchen,3188907.16,766947.21,913,24.05
+Stainless Steel Dinner Set,Home & Kitchen,3125724.54,734247.16,856,23.49
+Water Purifier,Home & Kitchen,3021104.66,709595.51,888,23.49
+Induction Cooktop,Home & Kitchen,2989880.53,716982.57,827,23.98
+Mixer Grinder 750W,Home & Kitchen,2451064.15,565788.20,740,23.08
+
+4. PAYMENT METHODS
+Payment Method,Orders,Share %,Delivered Sales (INR),Delivered Profit (INR)
+UPI,4972,49.72,63370989.29,14955113.77
+Credit/Debit Card,2074,20.74,24754970.00,5814059.23
+Cash on Delivery (COD),1458,14.58,19029801.12,4470739.93
+Net Banking,1024,10.24,12770042.08,2998841.32
+Amazon Pay Later,472,4.72,5968407.36,1458718.63
+
+5. FULFILLMENT CHANNELS
+Fulfillment,Orders,Share %,Delivered Sales (INR),Delivered Profit (INR),Delivered Margin %,Return Rate %
+Amazon (FBA),7054,70.54,87157423.47,20439114.54,23.45,4.76
+Seller Flex,1966,19.66,25626741.92,6226649.88,24.30,4.93
+Merchant (FBM),980,9.80,13110044.46,3031708.46,23.13,5.31
+
+6. STATE PERFORMANCE
+State,Orders,Delivered Sales (INR),Delivered Profit (INR),Delivered Margin %,Sales Share %
+Maharashtra,1840,24174523.05,5713531.17,23.63,19.20
+Karnataka,1515,20067259.82,4769795.25,23.77,15.94
+Delhi,1444,17864712.05,4155251.02,23.26,14.19
+Tamil Nadu,1109,14723620.94,3449457.35,23.43,11.70
+Uttar Pradesh,991,11769764.69,2740854.64,23.29,9.35
+Telangana,906,11312459.50,2668023.93,23.58,8.99
+West Bengal,665,8194319.56,1976461.35,24.12,6.51
+Gujarat,591,7702458.07,1864123.76,24.20,6.12
+Kerala,483,5335970.51,1225829.55,22.97,4.24
+Rajasthan,456,4749121.66,1134144.86,23.88,3.77
+
+7. EXECUTIVE INSIGHTS
+Topic,Finding,Summary
+Product,Electronics & Mobiles leads completed revenue,Electronics & Mobiles generated ₹9.95 Cr in delivered sales (79.1% of total delivered revenue) and ₹2.35 Cr in delivered profit (₹2.63 Cr including in-transit).
+Product,Laptop Backpack dominates both sales and profit,Laptop Backpack (Electronics & Mobiles) delivered ₹2.17 Cr in completed sales and ₹50.52 L in delivered net profit at a 23.3% margin.
+Growth,Sales momentum is trending upward (+7.4%),"Comparing the recent half (May 25–Aug 26) against the earlier period (Jan 24–Apr 25), average monthly delivered sales shifted by +7.4%. Peak month was Jul 24 at ₹48.73 L."
+Loss,9.85% of orders lost to returns & cancellations,"485 orders were returned (4.85%) and 500 were cancelled (5.00%), representing ₹1.56 Cr in unrealized order value with ₹0 recorded profit. Apparel & Fashion has the highest cancellation rate (5.74%), while Electronics & Mobiles leads returns (5.39%)."
+Channel,UPI & Amazon (FBA) anchor order volume,"UPI is the most popular payment method at 49.7% of orders (₹6.34 Cr delivered sales). On logistics, Amazon (FBA) delivers ₹8.72 Cr across 7,054 orders (70.5% share)."
+Geography,Maharashtra ranks #1 nationally,"Maharashtra leads India with ₹2.42 Cr in delivered sales (19.2% share) and ₹57.14 L in delivered profit across 1,840 orders. By comparison, Rajasthan recorded ₹47.49 L (456 orders)."
