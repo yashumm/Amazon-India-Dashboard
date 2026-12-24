@@ -81,11 +81,11 @@ The final findings will be based on verified dashboard calculations:
 
  8. How to Use the Dashboard
 
-1. Open the published Sapphire IQ dashboard.
-2. Upload the Amazon India sales Excel dataset.
-3. Explore the KPI cards and charts.
-4. Apply available filters to analyse specific periods, categories and states.
-5. Use the insights section to understand business performance.
+- Open the published Sapphire IQ dashboard.
+- Upload the Amazon India sales Excel dataset.-
+- Explore the KPI cards and charts.
+- Apply available filters to analyse specific periods, categories and states.
+- Use the insights section to understand business performance.
 
 9. Limitations
 
