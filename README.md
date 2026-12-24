@@ -1,4 +1,4 @@
- Sapphire IQ – Amazon India Sales Dashboard
+Sapphire IQ – Amazon India Sales Dashboard
 
 Student: Yasahswini MM  
 Project: Amazon India Sales Dashboard  
